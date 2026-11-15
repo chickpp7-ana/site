@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Анастасия Бортникова: мультролики, фотосессии, сайты и боты с нейросетями</title>
+  <meta name="description" content="Мультролики, AI-фотосессии, сайты, Telegram-боты и AI-агенты. Посмотрите работы, выберите формат и напишите: посчитаю и отвечу.">
+  <meta name="theme-color" content="#EFE6D2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lora:ital,wght@1,500&amp;display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body id="top">
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="topbar__brand" href="#top">Анастасия.</a>
+
+      <button class="topbar__toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span>Меню</span>
+        <svg class="topbar__toggle-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <line class="l1" x1="2" y1="5" x2="18" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line class="l2" x1="2" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line class="l3" x1="2" y1="15" x2="18" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="topbar__nav" id="menu" aria-label="Разделы">
+        <ul>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#works">Работы</a></li>
+          <li><a href="#prices">Цены</a></li>
+          <li><a href="#process">Как работаю</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран: плашки-умения между текстом и фото, инструменты в бегущей строке -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__grid hero__grid--chips">
+
+          <div class="hero__stage">
+            <p class="bracket hero__label">Анастасия Бортникова · AI-креатор</p>
+
+            <div class="hero__panel">
+              <img class="hero__portrait" src="media/portrait/portrait.jpg" width="1152" height="1100" alt="Анастасия Бортникова в кресле с телефоном">
+            </div>
+
+            <div class="hero__work" data-work>
+              <button class="work work--wide" type="button" id="work-button"
+                      data-video="media/video/mulan.mp4"
+                      data-poster="media/posters/mulan.jpg"
+                      aria-label="Смотреть ролик: сюжетный ролик «Мулан»">
+                <img src="media/posters/mulan.jpg" width="640" height="360" alt="" loading="eager">
+                <span class="work__play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+                </span>
+              </button>
+              <p class="work-caption hero__work-caption" id="work-caption">
+                <span class="bracket work-status">видео</span>
+                Сюжетный ролик «Мулан»
+              </p>
+            </div>
+            <!-- Плашки-умения: между текстом и фото (каждая ведёт к своему разделу) -->
+            <ul class="stickers hero__chips" aria-label="Что я делаю">
+              <li><a class="sticker" href="#works">AI-анимации и мультролики</a></li>
+              <li><a class="sticker" href="#photos">AI-фотосессии</a></li>
+              <li><a class="sticker" href="#photos">Фотосессии предметов</a></li>
+              <li><a class="sticker" href="#photos">Перенос одежды на человека</a></li>
+              <li><a class="sticker" href="#prices">Сайты</a></li>
+              <li><a class="sticker" href="#prices">Telegram-боты</a></li>
+              <li><a class="sticker" href="#prices">AI-агенты и AI-консультанты</a></li>
+              <li><a class="sticker" href="#prices">Telegram-приложения</a></li>
+              <li><a class="sticker" href="#prices">Дизайн для соцсетей</a></li>
+            </ul>
+
+          </div>
+
+          <div class="hero__text">
+            <h1 class="hero__title" id="hero-title">Мультролики, фотосессии и сайты <em class="accent">с&nbsp;нейросетями</em></h1>
+
+            <p class="hero__lead">Делаю всё, что связано с нейросетями. Посмотрите работы, выберите формат и напишите, что нужно: посчитаю и отвечу.</p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="https://t.me/anastasioses" target="_blank" rel="noopener">
+                <span>Написать в Telegram<span class="sr-only"> (откроется в новой вкладке)</span></span>
+                <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--secondary" href="https://instagram.com/lilcreatorr" target="_blank" rel="noopener">
+                <span>Instagram<span class="sr-only"> (откроется в новой вкладке)</span></span>
+                <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <p class="hero__alt">или <a href="mailto:manaenkova00@gmail.com">почта</a></p>
+            </div>
+
+            <p class="bracket hero__scroll">листай</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Бегущая строка: инструменты, с которыми работаю (из портфолио) -->
+      <div class="hero__marquee">
+        <div class="marquee" id="marquee">
+          <div class="marquee__viewport">
+            <div class="marquee__track" id="marquee-track">
+              <span class="marquee__copy">Работаю в: Seedance 2.0 / 2.5 · Higgsfield · Midjourney · Nano Banana · Kling · ElevenLabs · ChatGPT · Claude · CapCut · Figma ·</span>
+              <span class="marquee__copy" aria-hidden="true">Работаю в: Seedance 2.0 / 2.5 · Higgsfield · Midjourney · Nano Banana · Kling · ElevenLabs · ChatGPT · Claude · CapCut · Figma ·</span>
+            </div>
+          </div>
+          <button class="marquee__pause bracket" type="button" id="marquee-pause" aria-pressed="false" aria-label="Остановить бегущую строку">пауза</button>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Обо мне: сразу после первого экрана (по просьбе автора) -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__text">
+          <h2 class="h2" id="about-title">Обо <em class="accent">мне</em></h2>
+          <p>Я Анастасия, AI-креатор и SMM-менеджер. Делаю мультролики и анимацию, AI-фотосессии (в том числе в белье), дизайн для соцсетей, сайты, Telegram-ботов, Telegram-приложения, AI-консультантов и AI-агентов. Веду аккаунты в соцсетях. Работала с кафе, ресторанами, юристами, образовательным центром и спортивным клубом, поэтому понимаю задачи и бизнеса, и обычного человека. Работаю одна: отвечаю лично и довожу каждую работу до результата, который вам нравится.</p>
+          <div class="section__actions">
+            <a class="btn btn--secondary" href="https://t.me/anastasioses" target="_blank" rel="noopener"><span>Написать в Telegram<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+        <dl class="stats">
+          <div><dt>40+</dt><dd>мультроликов и анимаций</dd></div>
+          <div><dt>5+</dt><dd>фотосессий</dd></div>
+          <div><dt>6+</dt><dd>заказчиков в разных нишах</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 2. Работы: мультролики -->
+    <section class="section" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <h2 class="h2" id="works-title">Мультролики <em class="accent">в деле</em></h2>
+        <p class="section__lead">Нажмите на ролик, чтобы посмотреть. Больше работ в <a href="https://instagram.com/lilcreatorr" target="_blank" rel="noopener">Instagram @lilcreatorr<span class="sr-only"> (откроется в новой вкладке)</span></a>.</p>
+
+        <div class="ribbon" data-ribbon>
+          <div class="ribbon__head">
+            <p class="bracket">листай</p>
+            <div class="ribbon__tools">
+              <button class="ribbon__btn" type="button" data-dir="-1" aria-label="Предыдущие ролики"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <span class="bracket ribbon__count" aria-live="polite"><span data-ribbon-current>1</span> / 11</span>
+              <button class="ribbon__btn" type="button" data-dir="1" aria-label="Следующие ролики"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+          <ul class="ribbon__track" aria-label="Ролики">
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 540 / 960" data-video="media/video/ad-bakery.mp4" data-poster="media/posters/ad-bakery.jpg" aria-label="Смотреть ролик: Мультфильм для компании по производству хлебцов, сухих завтраков и правильных перекусов">
+                <img src="media/posters/ad-bakery.jpg" width="540" height="960" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">Мультфильм для компании по производству хлебцов, сухих завтраков и правильных перекусов</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 506 / 900" data-video="media/video/edu-center.mp4" data-poster="media/posters/edu-center.jpg" aria-label="Смотреть ролик: «Человечки объяснят»: давление, для репетиторского центра">
+                <img src="media/posters/edu-center.jpg" width="506" height="900" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Человечки объяснят»: давление</span>
+                <span class="work-note">для репетиторского центра</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 360 / 640" data-video="media/video/girl-mirror.mp4" data-poster="media/posters/girl-mirror.jpg" aria-label="Смотреть ролик: Реклама для семейного кафе">
+                <img src="media/posters/girl-mirror.jpg" width="360" height="640" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">Реклама для семейного кафе</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 540 / 960" data-video="media/video/ad-restaurant.mp4" data-poster="media/posters/ad-restaurant.jpg" aria-label="Смотреть ролик: Реклама для ресторана-пивоварни">
+                <img src="media/posters/ad-restaurant.jpg" width="540" height="960" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">Реклама для ресторана-пивоварни</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 617 / 880" data-video="media/video/snova-vy.mp4" data-poster="media/posters/snova-vy.jpg" aria-label="Смотреть ролик: «Снова вы?», личный проект">
+                <img src="media/posters/snova-vy.jpg" width="617" height="880" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Снова вы?»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 540 / 960" data-video="media/video/snowwhite.mp4" data-poster="media/posters/snowwhite.jpg" aria-label="Смотреть ролик: «Месть Белоснежки», личный проект">
+                <img src="media/posters/snowwhite.jpg" width="540" height="960" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Месть Белоснежки»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 900 / 512" data-video="media/video/eos.mp4" data-poster="media/posters/eos.jpg" aria-label="Смотреть ролик: «Эос и Титон», личный проект">
+                <img src="media/posters/eos.jpg" width="900" height="512" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Эос и Титон»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 360 / 640" data-video="media/video/turban.mp4" data-poster="media/posters/turban.jpg" aria-label="Смотреть ролик: «Жасмин», личный проект">
+                <img src="media/posters/turban.jpg" width="360" height="640" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Жасмин»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 360 / 640" data-video="media/video/red-thread.mp4" data-poster="media/posters/red-thread.jpg" aria-label="Смотреть ролик: «Легенда о красной нити судьбы», личный проект">
+                <img src="media/posters/red-thread.jpg" width="360" height="640" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Легенда о красной нити судьбы»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 360 / 640" data-video="media/video/pearl-sofa.mp4" data-poster="media/posters/pearl-sofa.jpg" aria-label="Смотреть ролик: «Ему же можно…», личный проект">
+                <img src="media/posters/pearl-sofa.jpg" width="360" height="640" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Ему же можно…»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+            <li class="card-work" data-work>
+              <button class="work" type="button" style="aspect-ratio: 404 / 720" data-video="media/video/velvet-girl.mp4" data-poster="media/posters/velvet-girl.jpg" aria-label="Смотреть ролик: «Картина в 3D», личный проект">
+                <img src="media/posters/velvet-girl.jpg" width="404" height="720" alt="" loading="lazy">
+                <span class="work__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+              </button>
+              <p class="work-caption">
+                <span class="bracket work-status">видео</span>
+                <span class="work-title">«Картина в 3D»</span>
+                <span class="work-note">личный проект</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="section__actions">
+          <a class="btn btn--secondary" href="https://t.me/anastasioses" target="_blank" rel="noopener"><span>Написать в Telegram<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <!-- 3. Работы: фотосессии -->
+    <section class="section section--photos" id="photos" aria-labelledby="photos-title">
+      <div class="container">
+        <h2 class="h2" id="photos-title">Фотосессии и <em class="accent">серии</em></h2>
+        <p class="section__lead">Образ героя сохраняется во всех кадрах. Нажмите на кадр, чтобы открыть его крупно.</p>
+        
+        <div class="series">
+          <div class="series__head">
+            <h3 class="series__title">Мои AI-образы</h3>
+            <p class="bracket">11 кадров</p>
+            <p class="series__text">Я в разных стилях: ретро-журнал, деловой образ, обложка и портреты.</p>
+          </div>
+          <ul class="ladder" id="ladder-me">
+              <li><button class="photo" type="button" data-series="me" data-full="media/photos/me/leather-jacket.jpg" data-alt="Портрет в бордовой кожаной куртке и юбке, белой рубашке с чёрным галстуком и очках" aria-label="Открыть крупно: Портрет в бордовой кожаной куртке и юбке, белой рубашке с чёрным галстуком и очках"><img src="media/photos/me/leather-jacket.jpg" width="1152" height="1536" alt="Портрет в бордовой кожаной куртке и юбке, белой рубашке с чёрным галстуком и очках" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-01.jpg" data-alt="Офисный образ: голубая рубашка и галстук" aria-label="Открыть крупно: Офисный образ: голубая рубашка и галстук"><img src="media/photos/me/anastasia-01.jpg" width="1050" height="1400" alt="Офисный образ: голубая рубашка и галстук" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-03.jpg" data-alt="Обложка журнала FILE" aria-label="Открыть крупно: Обложка журнала FILE"><img src="media/photos/me/anastasia-03.jpg" width="1050" height="1400" alt="Обложка журнала FILE" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-04.jpg" data-alt="Портрет на голубом фоне" aria-label="Открыть крупно: Портрет на голубом фоне"><img src="media/photos/me/anastasia-04.jpg" width="1050" height="1400" alt="Портрет на голубом фоне" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-05.jpg" data-alt="Ретро-образ в стиле 2000-х" aria-label="Открыть крупно: Ретро-образ в стиле 2000-х"><img src="media/photos/me/anastasia-05.jpg" width="1050" height="1400" alt="Ретро-образ в стиле 2000-х" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-09.jpg" data-alt="Уличная съёмка: джинсовая куртка и серебристая юбка" aria-label="Открыть крупно: Уличная съёмка: джинсовая куртка и серебристая юбка"><img src="media/photos/me/anastasia-09.jpg" width="1050" height="1400" alt="Уличная съёмка: джинсовая куртка и серебристая юбка" loading="lazy"></button></li>
+              <li hidden data-extra><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-12.jpg" data-alt="Студийная съёмка: серая футболка и наушники, лёжа" aria-label="Открыть крупно: Студийная съёмка: серая футболка и наушники, лёжа"><img src="media/photos/me/anastasia-12.jpg" width="1050" height="1400" alt="Студийная съёмка: серая футболка и наушники, лёжа" loading="lazy"></button></li>
+              <li hidden data-extra><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-16.jpg" data-alt="Портрет на плёнку в рамке, тёплый свет" aria-label="Открыть крупно: Портрет на плёнку в рамке, тёплый свет"><img src="media/photos/me/anastasia-16.jpg" width="1050" height="1400" alt="Портрет на плёнку в рамке, тёплый свет" loading="lazy"></button></li>
+              <li hidden data-extra><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-17.jpg" data-alt="Красный фон: чёрный костюм, белая рубашка и жёлтые очки, портрет" aria-label="Открыть крупно: Красный фон: чёрный костюм, белая рубашка и жёлтые очки, портрет"><img src="media/photos/me/anastasia-17.jpg" width="1050" height="1400" alt="Красный фон: чёрный костюм, белая рубашка и жёлтые очки, портрет" loading="lazy"></button></li>
+              <li hidden data-extra><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-19.jpg" data-alt="Красный фон: сидя на высоком стуле с блокнотом" aria-label="Открыть крупно: Красный фон: сидя на высоком стуле с блокнотом"><img src="media/photos/me/anastasia-19.jpg" width="1050" height="1400" alt="Красный фон: сидя на высоком стуле с блокнотом" loading="lazy"></button></li>
+              <li hidden data-extra><button class="photo" type="button" data-series="me" data-full="media/photos/me/anastasia-21.jpg" data-alt="Ночная съёмка на плёнку: серебристый пуховик, сидя у столба" aria-label="Открыть крупно: Ночная съёмка на плёнку: серебристый пуховик, сидя у столба"><img src="media/photos/me/anastasia-21.jpg" width="1050" height="1400" alt="Ночная съёмка на плёнку: серебристый пуховик, сидя у столба" loading="lazy"></button></li>
+          </ul>
+          <div class="series__more">
+            <button class="btn btn--secondary" type="button" data-more aria-expanded="false" aria-controls="ladder-me" data-label-open="Показать все 11 кадров" data-label-close="Показать меньше"><span>Показать все 11 кадров</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+        <div class="series">
+          <div class="series__head">
+            <h3 class="series__title">Героиня</h3>
+            <p class="bracket">6 кадров</p>
+            <p class="series__text">Одна героиня в разных образах: студийные, деловые и атмосферные кадры.</p>
+          </div>
+          <ul class="ladder" id="ladder-heroine">
+              <li><button class="photo" type="button" data-series="heroine" data-full="media/photos/heroine/geroinya1-01.jpg" data-alt="Белая рубашка, съёмка снизу" aria-label="Открыть крупно: Белая рубашка, съёмка снизу"><img src="media/photos/heroine/geroinya1-01.jpg" width="1047" height="1400" alt="Белая рубашка, съёмка снизу" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="heroine" data-full="media/photos/heroine/geroinya1-03.jpg" data-alt="Белая рубашка, книга и очки" aria-label="Открыть крупно: Белая рубашка, книга и очки"><img src="media/photos/heroine/geroinya1-03.jpg" width="1050" height="1400" alt="Белая рубашка, книга и очки" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="heroine" data-full="media/photos/heroine/geroinya1-04.jpg" data-alt="Платье в тонкую полоску" aria-label="Открыть крупно: Платье в тонкую полоску"><img src="media/photos/heroine/geroinya1-04.jpg" width="1050" height="1400" alt="Платье в тонкую полоску" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="heroine" data-full="media/photos/heroine/geroinya1-05.jpg" data-alt="Чёрный жакет и очки" aria-label="Открыть крупно: Чёрный жакет и очки"><img src="media/photos/heroine/geroinya1-05.jpg" width="1050" height="1400" alt="Чёрный жакет и очки" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="heroine" data-full="media/photos/heroine/geroinya2-01.jpg" data-alt="Белое боди и джинсы у стены" aria-label="Открыть крупно: Белое боди и джинсы у стены"><img src="media/photos/heroine/geroinya2-01.jpg" width="1045" height="1400" alt="Белое боди и джинсы у стены" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="heroine" data-full="media/photos/heroine/geroinya2-03.jpg" data-alt="Белое боди, студийный портрет" aria-label="Открыть крупно: Белое боди, студийный портрет"><img src="media/photos/heroine/geroinya2-03.jpg" width="1050" height="1400" alt="Белое боди, студийный портрет" loading="lazy"></button></li>
+          </ul>
+        </div>
+        <div class="series">
+          <div class="series__head">
+            <h3 class="series__title">Герой</h3>
+            <p class="bracket">7 кадров</p>
+            <p class="series__text">Мужской герой: студийные, ретро и уличные кадры.</p>
+          </div>
+          <ul class="ladder" id="ladder-hero">
+              <li><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-01.jpg" data-alt="Чёрно-белый портрет: джинсовая рубашка, сидя на стуле" aria-label="Открыть крупно: Чёрно-белый портрет: джинсовая рубашка, сидя на стуле"><img src="media/photos/hero/geroy-01.jpg" width="1050" height="1400" alt="Чёрно-белый портрет: джинсовая рубашка, сидя на стуле" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-03.jpg" data-alt="Студийный портрет: кудрявые волосы, чёрная майка" aria-label="Открыть крупно: Студийный портрет: кудрявые волосы, чёрная майка"><img src="media/photos/hero/geroy-03.jpg" width="1050" height="1400" alt="Студийный портрет: кудрявые волосы, чёрная майка" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-05.jpg" data-alt="Портрет с журналом: очки и тёмный пиджак" aria-label="Открыть крупно: Портрет с журналом: очки и тёмный пиджак"><img src="media/photos/hero/geroy-05.jpg" width="1050" height="1400" alt="Портрет с журналом: очки и тёмный пиджак" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-06.jpg" data-alt="Портрет на красном фоне: полосатая рубашка и галстуки" aria-label="Открыть крупно: Портрет на красном фоне: полосатая рубашка и галстуки"><img src="media/photos/hero/geroy-06.jpg" width="1050" height="1400" alt="Портрет на красном фоне: полосатая рубашка и галстуки" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-04.jpg" data-alt="Ретро-портрет на красном фоне: тёмные очки и старый телефон" aria-label="Открыть крупно: Ретро-портрет на красном фоне: тёмные очки и старый телефон"><img src="media/photos/hero/geroy-04.jpg" width="1050" height="1400" alt="Ретро-портрет на красном фоне: тёмные очки и старый телефон" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-08.jpg" data-alt="Портрет на оранжевом фоне: белая майка и золотые часы" aria-label="Открыть крупно: Портрет на оранжевом фоне: белая майка и золотые часы"><img src="media/photos/hero/geroy-08.jpg" width="1050" height="1283" alt="Портрет на оранжевом фоне: белая майка и золотые часы" loading="lazy"></button></li>
+              <li hidden data-extra><button class="photo" type="button" data-series="hero" data-full="media/photos/hero/geroy-07.jpg" data-alt="Уличная съёмка на плёнку: синяя майка и джинсы у стены" aria-label="Открыть крупно: Уличная съёмка на плёнку: синяя майка и джинсы у стены"><img src="media/photos/hero/geroy-07.jpg" width="1050" height="1400" alt="Уличная съёмка на плёнку: синяя майка и джинсы у стены" loading="lazy"></button></li>
+          </ul>
+          <div class="series__more">
+            <button class="btn btn--secondary" type="button" data-more aria-expanded="false" aria-controls="ladder-hero" data-label-open="Показать все 7 кадров" data-label-close="Показать меньше"><span>Показать все 7 кадров</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+        <div class="series">
+          <div class="series__head">
+            <h3 class="series__title">Модель</h3>
+            <p class="bracket">4 кадра</p>
+            <p class="series__text">Модель на оливковом, оранжевом, чёрном и сером фонах.</p>
+          </div>
+          <ul class="ladder" id="ladder-model">
+              <li><button class="photo" type="button" data-series="model" data-full="media/photos/model/model-01.jpg" data-alt="Съёмка на оливковом фоне: серая рубашка, поза на колене" aria-label="Открыть крупно: Съёмка на оливковом фоне: серая рубашка, поза на колене"><img src="media/photos/model/model-01.jpg" width="1050" height="1400" alt="Съёмка на оливковом фоне: серая рубашка, поза на колене" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="model" data-full="media/photos/model/model-03.jpg" data-alt="Съёмка на оранжевой сцене с прожекторами: прогиб и поза на одной ноге" aria-label="Открыть крупно: Съёмка на оранжевой сцене с прожекторами: прогиб и поза на одной ноге"><img src="media/photos/model/model-03.jpg" width="1050" height="1400" alt="Съёмка на оранжевой сцене с прожекторами: прогиб и поза на одной ноге" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="model" data-full="media/photos/model/model-04.jpg" data-alt="Съёмка на чёрном фоне: серая рубашка и чёрные шорты" aria-label="Открыть крупно: Съёмка на чёрном фоне: серая рубашка и чёрные шорты"><img src="media/photos/model/model-04.jpg" width="1050" height="1400" alt="Съёмка на чёрном фоне: серая рубашка и чёрные шорты" loading="lazy"></button></li>
+              <li><button class="photo" type="button" data-series="model" data-full="media/photos/model/model-05.jpg" data-alt="Съёмка на сером фоне: поза на одной ноге, длинные светлые волосы" aria-label="Открыть крупно: Съёмка на сером фоне: поза на одной ноге, длинные светлые волосы"><img src="media/photos/model/model-05.jpg" width="1050" height="1400" alt="Съёмка на сером фоне: поза на одной ноге, длинные светлые волосы" loading="lazy"></button></li>
+          </ul>
+        </div>
+        <div class="section__actions">
+          <a class="btn btn--secondary" href="https://t.me/anastasioses" target="_blank" rel="noopener"><span>Написать в Telegram<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <!-- 4. Услуги и цены -->
+    <section class="section" id="prices" aria-labelledby="prices-title">
+      <div class="container">
+        <h2 class="h2" id="prices-title">Услуги и <em class="accent">цены</em></h2>
+        <p class="section__lead">Цена зависит от сложности: сколько персонажей, сцен и деталей. Больше 3 минут или особая задача: напишите, посчитаю.</p>
+
+        <div class="price-group">
+          <h3 class="price-group__title">Мультролики</h3>
+          <ul class="price-list">
+            <li class="price-row">
+              <span class="price-row__name">Мультролик до 30 секунд</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">7 000 ₽</span>
+              <span class="price-row__note">оживляю до 4 картинок · 1–3 дня</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">Мультролик до 1 минуты</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 8 000 ₽</span>
+              <span class="price-row__note">оживляю до 10 картинок · 1–4 дня</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">Мультролик до 2 минут</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 10 000 ₽</span>
+              <span class="price-row__note">оживляю до 15 картинок · 1–4 дня</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">Мультролик до 3 минут</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 13 000 ₽</span>
+              <span class="price-row__note">оживляю до 20 картинок · 1–4 дня</span>
+            </li>
+          </ul>
+          <div class="price-group__order">
+            <a class="btn btn--secondary" href="https://t.me/anastasioses?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%80%D0%BE%D0%BB%D0%B8%D0%BA.%20%D0%94%D0%BB%D0%B8%D0%BD%D0%B0%3A%20___.%20%D0%94%D0%BB%D1%8F%20%D1%87%D0%B5%D0%B3%D0%BE%3A%20___.%20%D0%96%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9%20%D1%81%D1%80%D0%BE%D0%BA%3A%20___." target="_blank" rel="noopener"><span>Заказать мультролик<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="price-group">
+          <h3 class="price-group__title">Фотосессии</h3>
+          <p class="price-group__intro">AI-фотосессии, в том числе предметные съёмки, перенос одежды на человека и фотосессии в белье.</p>
+          <ul class="price-list">
+            <li class="price-row">
+              <span class="price-row__name">5 фото</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">3 500 ₽</span>
+              <span class="price-row__note">700 ₽ за кадр · 1–3 дня</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">10 фото</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">6 000 ₽</span>
+              <span class="price-row__note">600 ₽ за кадр · 1–3 дня</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">15 фото</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">8 000 ₽</span>
+              <span class="price-row__note">около 530 ₽ за кадр · 1–4 дня</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">20 фото</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">10 000 ₽</span>
+              <span class="price-row__note">500 ₽ за кадр · 1–4 дня</span>
+            </li>
+          </ul>
+          <div class="price-group__order">
+            <a class="btn btn--secondary" href="https://t.me/anastasioses?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%84%D0%BE%D1%82%D0%BE%D1%81%D0%B5%D1%81%D1%81%D0%B8%D1%8E.%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%84%D0%BE%D1%82%D0%BE%3A%20___.%20%D0%94%D0%BB%D1%8F%20%D1%87%D0%B5%D0%B3%D0%BE%3A%20___.%20%D0%96%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9%20%D1%81%D1%80%D0%BE%D0%BA%3A%20___." target="_blank" rel="noopener"><span>Заказать фотосессию<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="price-group">
+          <h3 class="price-group__title">Сайты, боты и AI</h3>
+          <ul class="price-list">
+            <li class="price-row">
+              <span class="price-row__name">Сайт</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 15 000 ₽</span>
+              <span class="price-row__note">лендинг или многостраничный · до 7 дней</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">Telegram-бот</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 10 000 ₽</span>
+              <span class="price-row__note">каталог, заявки, AI-консультант · до 7 дней</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">AI-агент</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 10 000 ₽</span>
+              <span class="price-row__note">личный AI-сотрудник в Telegram · до 7 дней</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">AI-консультант для сайта</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 10 000 ₽</span>
+              <span class="price-row__note">чат-помощник на сайте · до 7 дней</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">Telegram-приложение</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">от 15 000 ₽</span>
+              <span class="price-row__note">заявки, заказы, бонусы · до 7 дней</span>
+            </li>
+          </ul>
+          <div class="price-group__order">
+            <a class="btn btn--secondary" href="https://t.me/anastasioses?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20___%20(%D1%81%D0%B0%D0%B9%D1%82%2C%20%D0%B1%D0%BE%D1%82%2C%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%2C%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5).%20%D0%94%D0%BB%D1%8F%20%D1%87%D0%B5%D0%B3%D0%BE%3A%20___.%20%D0%96%D0%B5%D0%BB%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9%20%D1%81%D1%80%D0%BE%D0%BA%3A%20___." target="_blank" rel="noopener"><span>Заказать сайт или бота<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <div class="price-group">
+          <h3 class="price-group__title">По запросу</h3>
+          <ul class="price-list">
+            <li class="price-row">
+              <span class="price-row__name">Дизайн для соцсетей</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">по запросу</span>
+              <span class="price-row__note">сторис, карусели, логотипы, баннеры</span>
+            </li>
+            <li class="price-row">
+              <span class="price-row__name">SMM и ведение аккаунтов</span>
+              <span class="price-row__leader" aria-hidden="true"></span>
+              <span class="price-row__price bracket">по запросу</span>
+              <span class="price-row__note">цена зависит от числа аккаунтов</span>
+            </li>
+          </ul>
+          <div class="price-group__order">
+            <a class="btn btn--secondary" href="https://t.me/anastasioses?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%3A%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BE%D1%86%D1%81%D0%B5%D1%82%D0%B5%D0%B9%20%D0%B8%D0%BB%D0%B8%20SMM.%20%D0%A7%D1%82%D0%BE%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%3A%20___." target="_blank" rel="noopener"><span>Узнать цену<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 5. Условия: единственное тёмное пятно страницы -->
+    <section class="panel" id="conditions" aria-labelledby="conditions-title">
+      <div class="container">
+        <h2 class="h2" id="conditions-title">Простые <em class="accent">условия</em></h2>
+        <ul class="panel__list">
+          <li><strong>Оплата.</strong> Предоплата 50%, остальное после готового результата.</li>
+          <li><strong>Правки.</strong> Две бесплатные, дальше 200–500 ₽ за каждую.</li>
+          <li><strong>Сроки.</strong> От 1–3 дней для роликов и фото до 7 дней для сайтов и ботов. Срок зависит от сложности, срочные заказы обсуждаем.</li>
+          <li><strong>Цена.</strong> Зависит от сложности: сколько персонажей, сцен и деталей.</li>
+        </ul>
+      </div>
+    </section>
+    <!-- 6. Как проходит работа -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <h2 class="h2" id="process-title">Как проходит <em class="accent">работа</em></h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__no" aria-hidden="true">01</span>
+            <div class="step__body">
+              <h3 class="step__title">Пишете мне</h3>
+              <p>Что нужно, примерный объём и срок. Можно кнопкой «Заказать» или своими словами.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__no" aria-hidden="true">02</span>
+            <div class="step__body">
+              <h3 class="step__title">Уточняю и считаю</h3>
+              <p>Отвечаю лично, называю точную цену и срок.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__no" aria-hidden="true">03</span>
+            <div class="step__body">
+              <h3 class="step__title">Предоплата 50%</h3>
+              <p>После предоплаты начинаю работу.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__no" aria-hidden="true">04</span>
+            <div class="step__body">
+              <h3 class="step__title">Правки и результат</h3>
+              <p>Две правки бесплатно. Остальные 50% после готового результата, затем передаю файлы.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="hint">
+          <p class="bracket">Что написать в первом сообщении</p>
+          <ul class="plus-list">
+            <li>Что нужно: ролик, фото, сайт, бот…</li>
+            <li>Для чего это и желаемый срок.</li>
+            <li>Примеры, которые нравятся, если есть.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- 8. Контакты -->
+    <section class="section section--contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <h2 class="h2" id="contacts-title">Давайте <em class="accent">обсудим</em></h2>
+        <div class="contacts__actions">
+          <a class="btn btn--primary" href="https://t.me/anastasioses" target="_blank" rel="noopener"><span>Написать в Telegram<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn--secondary" href="https://instagram.com/lilcreatorr" target="_blank" rel="noopener"><span>Instagram<span class="sr-only"> (откроется в новой вкладке)</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="contacts__mail"><a href="mailto:manaenkova00@gmail.com">manaenkova00@gmail.com</a></p>
+        </div>
+        <p class="contacts__reply">Отвечаю в течение рабочего дня.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Анастасия Бортникова</p>
+      <a class="footer__top" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Плавающая кнопка: появляется, когда первый экран ушёл из виду -->
+  <a class="fab" id="fab" href="https://t.me/anastasioses" target="_blank" rel="noopener" aria-label="Написать в Telegram (откроется в новой вкладке)">
+    <span>Написать</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <!-- Окно просмотра фото -->
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фото">
+    <button class="lightbox__btn lightbox__close" type="button">Закрыть</button>
+    <div class="lightbox__stage">
+      <button class="lightbox__btn lightbox__nav" type="button" data-dir="-1" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" alt="">
+        <figcaption class="bracket lightbox__count"></figcaption>
+      </figure>
+      <button class="lightbox__btn lightbox__nav" type="button" data-dir="1" aria-label="Следующее фото"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </dialog>
+
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

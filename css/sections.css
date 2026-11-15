@@ -1,0 +1,318 @@
+/* Раскладка первого экрана. Порядок на телефоне: портрет, кадр работы, подпись, стикеры,
+   заголовок, абзац, кнопки, «листай», бегущая строка. Две колонки только от 1100 px. */
+
+.hero {
+  padding-top: var(--space-5);
+}
+
+.hero__grid {
+  display: grid;
+  /* Колонка не шире экрана: длинная строка плашек не должна растягивать страницу (на телефоне она сжималась) */
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-7);
+}
+
+.hero__stage,
+.hero__text {
+  min-width: 0;
+}
+
+/* ----- Сцена: портрет на подложке хаки ----- */
+.hero__stage {
+  position: relative;
+}
+
+.hero__label {
+  margin-bottom: var(--space-3);
+}
+
+/* Фото целиком, вместе со стулом, в родном фоне студии (без вырезания) */
+.hero__panel {
+  background: var(--color-accent-soft);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.hero__portrait {
+  width: 100%;
+  height: auto;
+}
+
+.hero__work {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-4);
+  margin: calc(-1 * var(--space-8)) 0 0 var(--space-4);
+}
+
+.hero__work-caption {
+  max-width: 360px;
+  padding-bottom: var(--space-1);
+}
+
+.hero__stickers {
+  margin-top: var(--space-5);
+}
+
+/* ----- Текст ----- */
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+.hero__title {
+  font-size: var(--fs-h1);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+.hero__lead {
+  max-width: 62ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+/* Перечень умений: две колонки, знак «+» перед каждым пунктом (без плашек) */
+.hero__skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2) var(--space-5);
+}
+
+.skills li {
+  position: relative;
+  padding-left: var(--space-5);
+  line-height: 1.4;
+}
+
+.skills li::before {
+  content: "+";
+  content: "+" / "";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent-strong);
+  font-weight: 500;
+}
+
+@media (min-width: 480px) {
+  .skills {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Вариант 2: полоса-перечень умений под фото (ссылки на разделы, без наклона) */
+.hero__strip {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+}
+
+.hero__alt {
+  font-size: var(--fs-caption);
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.hero__alt a {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-accent-strong);
+  font-weight: 500;
+}
+
+.hero__scroll {
+  margin-top: var(--space-2);
+}
+
+.hero__marquee {
+  margin-top: var(--space-7);
+}
+
+/* ----- Планшет: сцена остаётся сверху, шире ----- */
+@media (min-width: 720px) {
+  .hero {
+    padding-top: var(--space-6);
+  }
+
+}
+
+/* ----- Компьютер: две колонки ----- */
+@media (min-width: 1100px) {
+  .hero {
+    padding-top: var(--space-7);
+  }
+
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    column-gap: var(--space-9);
+  }
+
+  /* Сцена справа, хотя в разметке идёт первой (порядок как на телефоне) */
+  .hero__stage {
+    grid-column: 2;
+    grid-row: 1;
+    margin-bottom: var(--space-8);
+  }
+
+  .hero__text {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  /* В две колонки заголовок уже: размер зависит от ширины колонки, 72 px только на очень широких экранах */
+  .hero__title {
+    font-size: clamp(2.5rem, 1.2rem + 3.2vw, 4.5rem);
+  }
+
+  /* Абзац и кнопки уже и прижаты влево (правка автора): строк в абзаце больше, отступы прежние.
+     На телефоне и планшете кнопки по-прежнему на всю ширину. */
+  .hero__lead {
+    max-width: 340px;
+  }
+
+  .hero__actions .btn {
+    max-width: 340px;
+  }
+
+  /* Вариант 2: полоса под фото, в правой колонке; текст растягивается на обе строки */
+  .hero__grid--strip .hero__text {
+    grid-row: 1 / span 2;
+  }
+
+  .hero__strip {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* Кадр работы пересекает левый нижний угол подложки, подпись под ним */
+  .hero__work {
+    position: absolute;
+    left: calc(-1 * var(--space-7));
+    bottom: calc(-1 * var(--space-8) + var(--space-2));
+    margin: 0;
+  }
+
+  .work.work--wide {
+    width: 260px;
+  }
+
+  /* Стикеры в пустом верхнем правом углу фото (светлая стена), лицо не закрывают */
+  .hero__stickers {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+    width: 42%;
+    margin: 0;
+    justify-content: flex-end;
+  }
+}
+
+/* ============================================================
+   Вариант 4: плашки-умения посередине, на левом краю фото.
+   Узкий экран: одна строка с горизонтальной прокруткой (страница не растёт).
+   ============================================================ */
+.hero__grid--chips .hero__chips {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-4);
+  padding: var(--space-2) 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.hero__grid--chips .hero__chips::-webkit-scrollbar {
+  display: none;
+}
+
+.hero__grid--chips .hero__chips li {
+  flex: none;
+  --tilt: 0deg;
+}
+
+.hero__grid--chips .hero__chips .sticker {
+  white-space: nowrap;
+}
+
+@media (min-width: 1100px) {
+  .hero__grid--chips {
+    column-gap: calc(var(--space-9) + var(--space-5));
+  }
+
+  /* Столбец плашек в промежутке между текстом и фото, заходит на левый край фото */
+  .hero__grid--chips .hero__chips {
+    position: absolute;
+    top: 36px;
+    left: calc(-1 * (var(--space-9) + var(--space-5) + var(--space-6)));
+    width: 200px;
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    overflow: visible;
+  }
+
+  .hero__grid--chips .hero__chips li {
+    max-width: 200px;
+  }
+
+  .hero__grid--chips .hero__chips li:nth-child(odd)  { --tilt: -2deg; }
+  .hero__grid--chips .hero__chips li:nth-child(even) { --tilt: 2deg; }
+
+  .hero__grid--chips .hero__chips .sticker {
+    white-space: normal;
+    justify-content: flex-end;
+    text-align: right;
+  }
+
+  /* Кадр работы переезжает в правый нижний угол фото (слева заняты плашками), подпись слева от него */
+  .hero__grid--chips .hero__work {
+    left: auto;
+    right: calc(-1 * var(--space-5));
+    flex-direction: row-reverse;
+  }
+
+  .hero__grid--chips .hero__work-caption {
+    max-width: 200px;
+    text-align: right;
+  }
+}
+
+/* ============================================================
+   Разделы 2–8: общие поправки раскладки
+   ============================================================ */
+.hero {
+  padding-bottom: 0;
+}
+
+.section--contacts {
+  padding-bottom: var(--space-8);
+}

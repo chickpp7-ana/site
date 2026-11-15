@@ -1,0 +1,67 @@
+/* Токены оформления. Источник: project-docs/04_Руководство_по_оформлению.md.
+   Значения здесь единственные: цвета, размеры и отступы в других файлах берутся только отсюда. */
+
+:root {
+  /* Цвета (контраст посчитан в руководстве, раздел «Цвета») */
+  --color-bg: #EFE6D2;            /* бежевый: фон страницы */
+  --color-text: #181B12;          /* основной текст */
+  --color-text-muted: #5A5F48;    /* подписи */
+  --color-accent: #7A7F45;        /* хаки: большие области, крупные цифры */
+  --color-accent-strong: #565B2C; /* глубокий хаки: кнопки, скобки, акцентные слова */
+  --color-accent-soft: #C9D69A;   /* фисташка: стикеры, наведение */
+  --color-dark: #2F3520;          /* тёмный болотный: нажатие, панель «Условия» */
+  --color-on-dark: #FFFFFF;
+  --color-focus: #1B4FC4;         /* кольцо фокуса на светлом */
+  --color-error: #9B2C20;         /* текст ошибки загрузки */
+  --color-line: rgba(24, 27, 18, 0.25);
+
+  /* Шрифты (запасные на случай, если шрифт не загрузился) */
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+
+  /* Шкала отступов: все отступы только из неё */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+  --space-9: 120px;
+
+  /* Форма и раскладка (узкий экран) */
+  --radius: 14px;
+  --gutter: 20px;
+  --column-gap: 16px;
+  --content-width: 1180px;
+  --button-height: 52px;
+  --topbar-height: 56px;
+  --marquee-height: 52px;
+  --section-space: var(--space-8);
+
+  /* Текст (узкий экран) */
+  --fs-h1: clamp(2.5rem, 1.2rem + 4.6vw, 4.5rem);   /* 40 → 72 px */
+  --fs-body: 1.0625rem;      /* 17 px */
+  --fs-caption: 0.875rem;    /* 14 px */
+  --fs-button: 1rem;         /* 16 px */
+  --fs-brand: 1.25rem;       /* 20 px */
+  --fs-nav: 1rem;
+
+  /* Движение */
+  --t-fast: 150ms;
+  --t-medium: 200ms;
+}
+
+@media (min-width: 720px) {
+  :root {
+    --gutter: 40px;
+    --column-gap: 24px;
+    --button-height: 56px;
+    --topbar-height: 64px;
+    --marquee-height: 56px;
+    --section-space: var(--space-9);
+    --fs-body: 1.125rem;     /* 18 px */
+    --fs-button: 1.0625rem;  /* 17 px */
+  }
+}
