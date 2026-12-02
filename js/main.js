@@ -38,10 +38,8 @@
     });
   }
 
-  /* ---------- Бегущая строка: скорость ~50 px/с и кнопка «пауза» ---------- */
-  var marquee = document.getElementById("marquee");
+  /* ---------- Бегущая строка: скорость ~50 px/с. Кнопки паузы нет (решение автора), пауза при наведении мышью ---------- */
   var track = document.getElementById("marquee-track");
-  var pauseBtn = document.getElementById("marquee-pause");
 
   function setMarqueeSpeed() {
     if (!track) return;
@@ -49,18 +47,10 @@
     if (half > 0) track.style.setProperty("--marquee-duration", Math.round(half / 50) + "s");
   }
 
-  if (marquee && track && pauseBtn) {
+  if (track) {
     setMarqueeSpeed();
     window.addEventListener("load", setMarqueeSpeed);
     window.addEventListener("resize", setMarqueeSpeed);
-
-    pauseBtn.addEventListener("click", function () {
-      var paused = !marquee.classList.contains("is-paused");
-      marquee.classList.toggle("is-paused", paused);
-      pauseBtn.setAttribute("aria-pressed", String(paused));
-      pauseBtn.setAttribute("aria-label", paused ? "Запустить бегущую строку" : "Остановить бегущую строку");
-      pauseBtn.textContent = paused ? "играть" : "пауза";
-    });
   }
 
   /* ---------- Ролики: запуск на месте (первый экран и лента) ---------- */
@@ -331,4 +321,20 @@
       if (el) spy.observe(el);
     });
   }
+})();
+
+/* ---------- Билеты с ценами: наклон за курсором и блик ---------- */
+(function () {
+  "use strict";
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !window.matchMedia("(hover: hover)").matches) return;
+  document.querySelectorAll(".tk").forEach(function (t) {
+    t.addEventListener("pointermove", function (e) {
+      var r = t.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+      t.style.setProperty("--ry", ((px - .5) * 14).toFixed(2) + "deg");
+      t.style.setProperty("--rx", ((.5 - py) * 10).toFixed(2) + "deg");
+      t.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+      t.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+    });
+    t.addEventListener("pointerleave", function () { t.style.setProperty("--rx", "0deg"); t.style.setProperty("--ry", "0deg"); });
+  });
 })();

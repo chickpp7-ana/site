@@ -1164,3 +1164,98 @@
 .series__more .btn {
   max-width: 340px;
 }
+
+/* ---------- Плюсы мультроликов (под заголовком группы цен) ---------- */
+.perks { display: grid; gap: var(--space-2); margin-top: var(--space-3); }
+@media (min-width: 720px) { .perks { grid-template-columns: 1fr 1fr; column-gap: var(--space-6); } }
+.perks li { position: relative; padding-left: var(--space-5); line-height: 1.4; }
+.perks li::before { content: "+"; content: "+" / ""; position: absolute; left: 0; color: var(--color-accent-strong); font-weight: 600; }
+.perks a { color: var(--color-accent-strong); font-weight: 500; }
+
+/* Две второстепенные кнопки в одну строку (Instagram + ВКонтакте) */
+.btn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); width: 100%; max-width: 560px; }
+.btn-pair .btn { max-width: none; padding: 0 var(--space-4); }
+.hero__actions .btn-pair { max-width: 340px; }
+@media (max-width: 359px) { .btn-pair { grid-template-columns: 1fr; } }
+
+
+/* ===== Цены билетами (утверждено автором 02.12.2026) ===== */
+.tickets { list-style: none; padding: 0; margin-bottom: 0; }
+
+    .tickets { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: var(--space-6) var(--space-5); margin-top: var(--space-5); perspective: 900px; }
+
+    .tk {
+      --ink: var(--color-accent-strong);       /* цвет корешка (меняется по группам) */
+      --on-ink: #fff;
+      --edge: var(--ink);                       /* окантовка билета */
+      --paper: #f8efd9;
+      --rx: 0deg; --ry: 0deg; --mx: 50%; --my: 50%;
+      position: relative; display: grid; grid-template-columns: 1fr 104px; min-height: 176px;
+      border-radius: 10px; color: var(--color-text);
+      filter: drop-shadow(0 2px 2px rgba(24, 27, 18, .12));
+      transform: rotateX(var(--rx)) rotateY(var(--ry));
+      transform-style: preserve-3d;
+      transition: transform .35s cubic-bezier(.2, .8, .2, 1), filter .35s;
+      /* вырезы-полукруги на линии отрыва */
+      -webkit-mask: radial-gradient(circle 11px at calc(100% - 104px) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+                    radial-gradient(circle 11px at calc(100% - 104px) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+              mask: radial-gradient(circle 11px at calc(100% - 104px) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+                    radial-gradient(circle 11px at calc(100% - 104px) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+    }
+    .tk--photo  { --ink: #6E1F2C; }                 /* бордовый: фотосессии */
+    .tk--sites  { --ink: var(--color-dark); }        /* тёмный болотный: сайты и боты */
+    .tk--custom { --ink: var(--color-accent-soft); --on-ink: var(--color-text); --edge: var(--color-accent-strong); }
+
+    /* бумага с волокнами и тонкой рамкой, как у старого билета */
+    .tk__main {
+      position: relative; display: grid; align-content: space-between; gap: var(--space-2);
+      padding: 18px 20px 16px;
+      background:
+        repeating-linear-gradient(115deg, rgba(24,27,18,.018) 0 2px, transparent 2px 5px),
+        radial-gradient(120% 90% at 0% 0%, #fffaf0 0%, var(--paper) 60%);
+      border-radius: 10px 0 0 10px;
+      box-shadow: inset 0 0 0 2.5px var(--edge), inset 0 0 0 7px var(--paper), inset 0 0 0 8px color-mix(in srgb, var(--edge) 50%, transparent);
+    }
+    
+    .tk__top { display: flex; justify-content: space-between; gap: var(--space-3); font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-text-muted); }
+    .tk__serial { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .06em; color: var(--ink); }
+    .tk--custom .tk__serial { color: var(--color-accent-strong); }
+    .tk__big { font-size: 2.75rem; font-weight: 400; line-height: 1; letter-spacing: -.02em; }
+    .tk__unit { font-size: 1.0625rem; color: var(--color-text-muted); letter-spacing: 0; }
+    .tk__name { font-size: 1.0625rem; font-weight: 500; line-height: 1.25; }
+    .tk__meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .8125rem; color: var(--color-text-muted); }
+    .tk__meta b { color: var(--color-text); font-weight: 600; }
+
+    /* линия отрыва: перфорация точками */
+    .tk__main::after { content: ""; position: absolute; top: 14px; bottom: 14px; right: -2px; width: 3px;
+      background: radial-gradient(circle, color-mix(in srgb, var(--color-text) 45%, transparent) 1.2px, transparent 1.6px) 0 0 / 3px 8px repeat-y; }
+
+    /* корешок с ценой и штрихкодом */
+    .tk__stub {
+      position: relative; box-shadow: inset 0 2.5px 0 var(--edge), inset -2.5px 0 0 var(--edge), inset 0 -2.5px 0 var(--edge); display: grid; grid-template-rows: auto 1fr auto; justify-items: center; align-items: center;
+      padding: 14px 8px 12px; border-radius: 0 10px 10px 0;
+      background: linear-gradient(160deg, color-mix(in srgb, var(--ink) 88%, #fff) 0%, var(--ink) 55%);
+      color: var(--on-ink); text-align: center;
+      transform-origin: 0 50%;
+      transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+    }
+    .tk__from { font-size: .75rem; opacity: .85; }
+    .tk__price { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: 1.25rem; line-height: 1.15; }
+    .tk__price small { display: block; font-size: .75rem; font-style: normal; font-family: var(--font-sans); opacity: .85; }
+    .tk__brand { font-size: .5625rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; opacity: .75; padding-bottom: 6px; border-bottom: 1px dashed currentColor; }
+    .tk__barcode { width: 70px; height: 26px; color: currentColor; opacity: .9; }
+
+    /* блик бумаги, бегает за курсором */
+    .tk::after { content: ""; position: absolute; inset: 0; border-radius: 10px; pointer-events: none; opacity: 0;
+      background: radial-gradient(240px circle at var(--mx) var(--my), rgba(255,255,255,.45), transparent 60%);
+      transition: opacity .3s; mix-blend-mode: soft-light; }
+
+    @media (hover: hover) {
+      .tk:hover { filter: drop-shadow(0 18px 22px rgba(24, 27, 18, .22)) drop-shadow(0 4px 6px rgba(24, 27, 18, .14));
+        transform: rotateX(var(--rx)) rotateY(var(--ry)) translateY(-10px) scale(1.06); z-index: 2; }
+      .tk:hover::after { opacity: 1; }
+      /* корешок как будто надорвали */
+      .tk:hover .tk__stub { transform: translateX(5px) rotate(3deg); }
+    }
+        @media (prefers-reduced-motion: reduce) { .tk, .tk:hover, .tk__stub, .tk:hover .tk__stub { transform: none !important; transition: none; } }
+    @media (max-width: 380px) { .tk { grid-template-columns: 1fr 92px; } }
