@@ -390,3 +390,11 @@ details[open] > summary .folder__icon::after { transform: rotate(0deg); }
 .quiz__body > * { animation: quizIn .3s ease both; }
 @keyframes quizIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .quiz__body > *, .quiz__opt { animation: none; transition: none; } }
+
+/* Шестизначные цены (сайты от 100 000 ₽) помещаются в корешок билета */
+.tk__price--long { font-size: 1.02rem; letter-spacing: -0.01em; white-space: nowrap; }
+@media (max-width: 480px) {
+  .tk__price { font-size: 1.05rem; white-space: nowrap; letter-spacing: -0.01em; }
+  .tk__price--long { font-size: .9rem; }
+  .tk--custom .tk__price { white-space: normal; }
+}

@@ -546,13 +546,20 @@
       { label: "20 фото", name: "фотосессия, 20 фото", price: "10 000 ₽", time: "1–4 дня" },
       { label: NOT_SURE, name: "фотосессия", price: "от 3 500 ₽", time: "1–4 дня" }
     ] },
-    { id: "dev", label: "Сайт, бот или AI", q: "Что именно нужно?", what: "", options: [
-      { label: "Сайт", name: "сайт", price: "от 15 000 ₽", time: "до 7 дней" },
+    { id: "site", label: "Сайт", q: "Какой сайт нужен?", what: "", options: [
+      { label: "Простой лендинг", name: "простой лендинг", price: "от 30 000 ₽", time: "до 7 дней" },
+      { label: "Сайт-визитка", name: "сайт-визитка", price: "от 40 000 ₽", time: "до 7 дней" },
+      { label: "Многостраничный сайт", name: "многостраничный сайт", price: "от 60 000 ₽", time: "до 7 дней" },
+      { label: "Корпоративный сайт", name: "корпоративный сайт", price: "от 100 000 ₽", time: "до 7 дней" },
+      { label: "Интернет-магазин", name: "интернет-магазин", price: "от 120 000 ₽", time: "до 7 дней" },
+      { label: NOT_SURE, name: "сайт", price: "от 30 000 ₽", time: "до 7 дней" }
+    ] },
+    { id: "bot", label: "Бот или AI", q: "Что именно нужно?", what: "", options: [
       { label: "Telegram-бот", name: "Telegram-бот", price: "от 10 000 ₽", time: "до 7 дней" },
       { label: "AI-агент", name: "AI-агент", price: "от 10 000 ₽", time: "до 7 дней" },
       { label: "AI-консультант", name: "AI-консультант", price: "от 10 000 ₽", time: "до 7 дней" },
       { label: "Telegram-приложение", name: "Telegram-приложение", price: "от 15 000 ₽", time: "до 7 дней" },
-      { label: NOT_SURE, name: "сайт, бот или AI-помощник", price: "от 10 000 ₽", time: "до 7 дней" }
+      { label: NOT_SURE, name: "бот или AI-помощник", price: "от 10 000 ₽", time: "до 7 дней" }
     ] },
     { id: "design", label: "Дизайн для соцсетей", q: "Что нужно сделать?", what: "", options: [
       { label: "Сторис", name: "дизайн сторис" },
